@@ -1,0 +1,15 @@
+Sample generated text examples (these are illustrative; run the model locally to produce real outputs).
+
+Seed: "to be or not to be"
+Generated (example):
+to be or not to be the king of the world and the time of the world and the sea and the great world and the world and the
+
+Seed: "shall i compare thee to a"
+Generated (example):
+shall i compare thee to a summer day and the sun and the time and the life of the world and the day and the soul of the
+
+Seed: "what light through yonder window breaks"
+Generated (example):
+what light through yonder window breaks and the flower of the night and the love of the heart and the end of the day and the
+
+Notes: Run real training (may take hours depending on hardware) to produce authentic outputs. Try varying --seq_length, --num_layers, and --temperature to get different styles and coherence.
